@@ -1,0 +1,2 @@
+
+Eklentiyi kurup etkinleştirdikten sonra oluşturduğumuz Wordpress Short Code ile kullanabilirsiniz eğer il seçmezseniz Ankara seçili olarak gelir. Kullanmak istediğiniz yerde [nobetciEczane] yazarsanız o günün Ankara ilimizde ki nöbetçi eczanelerini gösterir.
